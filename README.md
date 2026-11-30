@@ -69,4 +69,11 @@ Script em Python (`relatorio_cca.py`) lê a tabela `clientes` do banco MySQL `CC
 - O arquivo `relatorio_cca.xlsx` não é enviado ao GitHub (está no `.gitignore`).
 
 
+## Gráficos
+
+### Financiamento por programa
+![Financiamento por programa](financiamento_por_programa.png)
+
+### Prazo médio de vistoria por credenciado
+![Prazo médio da vistoria por credenciado](prazo_vistoria_por_credenciado.png)
 
