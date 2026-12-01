@@ -60,3 +60,8 @@ with pd.ExcelWriter("relatorio_cca.xlsx") as writer:
     relatorio.to_excel(writer, sheet_name="Programa e Agência", index=False)
     resultado3.to_excel(writer, sheet_name="Faixa de Valor")
     resultado4.to_excel(writer, sheet_name="Prazo Vistoria")
+
+
+
+
+
